@@ -1,7 +1,32 @@
-* Firebnb
+#+TITLE: Firebnb
+#+AUTHOR: Aicha Bnousinane
+#+DATE: 2024
 
-Firebnb est une plateforme en ligne qui met en relation des personnes souhaitant louer leur propriété avec celles qui recherchent un hébergement, généralement pour des séjours de courte durée.
+Firebnb est une plateforme en ligne qui met en relation des personnes souhaitant louer leur propriété avec celles qui recherchent un hébergement, généralement pour des séjours de courte durée. Elle permet aux propriétaires de générer facilement des revenus à partir de leur bien immobilier et offre aux locataires une alternative plus économique et conviviale que les hôtels traditionnels, créant une expérience de séjour chaleureuse et personnalisée.
 
-Firebnb permet aux propriétaires de générer des revenus facilement à partir de leur bien immobilier.
+* Fonctionnalités
 
-Du côté des locataires, l'utilisation de Firebnb offre souvent une alternative plus économique et plus conviviale que les hôtels traditionnels, créant une expérience de séjour plus chaleureuse et personnalisée.
+- Consultation et filtrage des logements en temps réel.
+- Réservation de logements directement depuis l’application.
+- Gestion des utilisateurs, logements et réservations via une API REST sécurisée.
+- Endpoints sécurisés grâce à Auth0 pour une authentification fiable.
+- Architecture MVP (Model-View-Presenter) pour améliorer la maintenabilité et la testabilité.
+- Interface utilisateur fluide et intuitive développée avec Android Studio.
+- Communication sécurisée avec l’API via requêtes HTTP.
+- Gestion locale des données avec synchronisation vers l’API.
+
+* Technologies utilisées
+
+- Kotlin
+- Android Studio
+- Architecture logicielle MVP
+- JUnit / Mockito
+
+* Compétences mises en pratique
+
+- Développement mobile Android et architecture logicielle.
+- Conception et consommation d’API REST.
+- Gestion sécurisée des utilisateurs et des sessions.
+- Développement d’interfaces utilisateur intuitives et responsives.
+- Synchronisation des données entre le client mobile et le serveur.
+- Mise en place de la communication client-serveur sécurisée.
